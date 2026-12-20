@@ -1,8 +1,8 @@
 # 2027 销售实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的销售方向的实习岗位，共 126 个，每天自动更新。
+最近 30 天企业官网新发布的销售方向的实习岗位，共 123 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_sales_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,9 +50,9 @@
 
 ## 目录
 
-- [销售行政/商务](#销售行政商务)（46）
-- [医疗销售](#医疗销售)（31）
-- [销售](#销售)（22）
+- [销售行政/商务](#销售行政商务)（45）
+- [医疗销售](#医疗销售)（30）
+- [销售](#销售)（21）
 - [金融销售](#金融销售)（8）
 - [汽车销售](#汽车销售)（8）
 - [服务业销售](#服务业销售)（5）
@@ -109,7 +109,6 @@
 | 小红书 | 小红书商业化广告业务支持实习生 | 广州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1170981.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1) |
 | 万豪 | 市场销售部实习生 Sales & Marketing Trainee | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163339.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1) |
 | 中国太平 | 温州中支服务拓展部-实习生岗 | 温州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165973.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1) |
-| 太平健康养老 | 销售部实习生 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161108.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1) |
 
 ## 医疗销售
 
@@ -145,7 +144,6 @@
 | 康希诺生物 | 医药信息沟通实习生(J11323) | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176313.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE) |
 | 康希诺生物 | 医药信息沟通实习生(J11191) | 青岛 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176312.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE) |
 | Roche | 实习医药信息顾问 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1167774.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE) |
-| 艾伯维 | 业务实习生 - 青岛 | 青岛 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160000.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE) |
 
 ## 销售
 
@@ -172,7 +170,6 @@
 | 海康威视 | 湖南业务中心-解决方案行销工程师-实习生-长沙 | 长沙 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171031.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE) |
 | 海康威视 | 湖南业务中心-销售工程师-实习生-长沙 | 长沙 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171030.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE) |
 | 苹果 | Intern for Channel Partner, Ad Platforms | — | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167681.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE) |
-| 阿里巴巴 | AI Native GenAI BD Intern - Sunnyvale | — | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159318.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE) |
 
 ## 金融销售
 
