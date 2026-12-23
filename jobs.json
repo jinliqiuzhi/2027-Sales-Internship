@@ -1,13 +1,346 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1221258,
+      "title": "Sales Intern",
+      "company": "重庆日立能源变压器有限公司",
+      "brand": "重庆日立能源变压器",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Ey5693doEzE2mUxQY3HB3WS.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hitachienergy.zhiye.com/intern/detail?jobAdId=da08aad5-2827-478e-af89-3943f297fa6f",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "销售行政/商务",
+      "category_l3": "销售助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": "You can be pursuing or qualified in any bachelor's degree.",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office software application skills",
+        "English listening, speaking, reading and writing skills"
+      ],
+      "posted_at": "2026-12-22T17:05:00.234133",
+      "first_seen_at": "2026-12-22T21:30:26.853549",
+      "last_seen_at": "2026-12-22T21:31:21.173604"
+    },
+    {
+      "id": 1221324,
+      "title": "销售实习生(J19366)",
+      "company": "金山云",
+      "brand": "金山云",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NkAgG4D8s7A1dSIDF352VHM.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://jssoft.zhiye.com/intern/detail?jobAdId=d5418941-a77e-49b4-a428-931815235015",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "销售行政/商务",
+      "category_l3": "销售助理",
+      "education_min": "bachelor",
+      "years_min": 0.5,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "需要工作半年以上",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "表达能力",
+        "沟通",
+        "分析及判断能力",
+        "客户服务意识"
+      ],
+      "posted_at": "2026-12-22T06:04:11",
+      "first_seen_at": "2026-12-22T21:43:51.770107",
+      "last_seen_at": "2026-12-22T21:45:47.493930"
+    },
+    {
+      "id": 1220720,
+      "title": "项目实习生-机构销售(J20041)",
+      "company": "中金公司",
+      "brand": "中金公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cicc.zhiye.com/social/detail?jobAdId=25c5468e-f092-4bdd-8001-656769180aeb",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "金融销售",
+      "category_l3": "机构业务经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "金融学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "国内外院校本科及以上在读，经济、金融、管理等相关专业优先。",
+      "major_requirement": "经济、金融、管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "常用办公软件",
+        "iFind等金融数据终端"
+      ],
+      "posted_at": "2026-12-22T01:58:33",
+      "first_seen_at": "2026-12-22T20:27:00.078613",
+      "last_seen_at": "2026-12-22T20:38:17.628950"
+    },
+    {
+      "id": 1221177,
+      "title": "医药业务实习生-广州",
+      "company": "拜尔(ADR)",
+      "brand": "拜尔",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TYJ5yI7TnC3ys79h3O8B5B.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bayer/148388#/job/f23a9a01-c23b-4e8c-87e7-d9dc0de6e310",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "医疗销售",
+      "category_l3": "医药代表",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学",
+        "药学"
+      ],
+      "graduation_requirement": "本科/研究生在读",
+      "major_requirement": "医学、药学相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI 工具",
+        "MS Office（Word / Excel / PPT）"
+      ],
+      "posted_at": "2026-12-22T01:33:54",
+      "first_seen_at": "2026-12-22T21:07:29.304457",
+      "last_seen_at": "2026-12-22T21:08:20.850718"
+    },
+    {
+      "id": 1220517,
+      "title": "实习医药信息顾问",
+      "company": "Roche",
+      "brand": "Roche",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2KRIJ42tWEGy3rySrH4yFGRR.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.roche.com/global/en/job/ROCHGLOBAL202612133089EXTERNALENGLOBAL/实习医药信息顾问",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "医疗销售",
+      "category_l3": "医药代表",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学"
+      ],
+      "graduation_requirement": "在校大学生",
+      "major_requirement": "本科及以上学历，医药相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel、PPT、Word等办公应用软件",
+        "英语书写能力"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T20:07:02.375905",
+      "last_seen_at": "2026-12-22T20:13:28.772957"
+    },
+    {
+      "id": 1220054,
+      "title": "渠道赋能与商务实习生",
+      "company": "小红书",
+      "brand": "小红书",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://job.xiaohongshu.com/campus/position/23481",
+      "status": "open",
+      "cities": [
+        "上海",
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "销售行政/商务",
+      "category_l3": "销售助理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件",
+        "EXCEL的函数、数据透视表",
+        "数据处理和分析能力",
+        "小红书"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:23:05.868046",
+      "last_seen_at": "2026-12-22T19:24:27.647846"
+    },
     {
       "id": 1217488,
       "title": "BAIC AI × 生物医药对外合作实习生",
       "company": "阿斯利康中国",
       "brand": "阿斯利康中国",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4Da8ELr5qax29YLF7ehPVI.png",
       "company_tags": [
         "foreign"
       ],
@@ -71,14 +404,14 @@
       ],
       "posted_at": "2026-12-21T09:58:00",
       "first_seen_at": "2026-12-21T19:14:22.973348",
-      "last_seen_at": "2026-12-21T19:15:55.817351"
+      "last_seen_at": "2026-12-22T19:14:43.159955"
     },
     {
       "id": 1218776,
       "title": "商务助理岗(J12378)",
       "company": "易点天下",
       "brand": "易点天下",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3MqqXr4wfELd24OWZG1XMaV1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3y1Zlw1YHZtR3PO9i032a8Mo.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -123,7 +456,7 @@
       ],
       "posted_at": "2026-12-21T09:25:48",
       "first_seen_at": "2026-12-21T20:51:28.638920",
-      "last_seen_at": "2026-12-21T20:52:19.767289"
+      "last_seen_at": "2026-12-22T21:05:32.534926"
     },
     {
       "id": 1218291,
@@ -178,7 +511,7 @@
       ],
       "posted_at": "2026-12-21T06:15:31",
       "first_seen_at": "2026-12-21T20:06:53.838776",
-      "last_seen_at": "2026-12-21T20:08:21.266051"
+      "last_seen_at": "2026-12-22T20:22:47.856554"
     },
     {
       "id": 1219283,
@@ -230,7 +563,7 @@
       "skills": [],
       "posted_at": "2026-12-21T06:12:39",
       "first_seen_at": "2026-12-21T21:48:22.737758",
-      "last_seen_at": "2026-12-21T21:49:19.358136"
+      "last_seen_at": "2026-12-22T21:42:22.644368"
     },
     {
       "id": 1218293,
@@ -278,7 +611,7 @@
       ],
       "posted_at": "2026-12-21T02:21:16",
       "first_seen_at": "2026-12-21T20:07:01.094210",
-      "last_seen_at": "2026-12-21T20:08:37.990301"
+      "last_seen_at": "2026-12-22T20:04:45.438588"
     },
     {
       "id": 1218984,
@@ -328,14 +661,14 @@
       "skills": [],
       "posted_at": "2026-12-21T01:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:07:25.926198"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1217682,
       "title": "销售运营专员实习生-2027届",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -383,14 +716,14 @@
       ],
       "posted_at": "2026-12-21T00:35:24.167000",
       "first_seen_at": "2026-12-21T19:21:31.653742",
-      "last_seen_at": "2026-12-21T19:22:06.399079"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1218142,
       "title": "飞猪-低星酒店实习生-厦门",
       "company": "阿里巴巴",
       "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -436,14 +769,14 @@
       "skills": [],
       "posted_at": "2026-12-20T22:49:41",
       "first_seen_at": "2026-12-21T19:54:58.814602",
-      "last_seen_at": "2026-12-21T20:08:14.485096"
+      "last_seen_at": "2026-12-22T19:46:44.751809"
     },
     {
       "id": 1217810,
       "title": "校招-乐道顾问-张家港",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -494,7 +827,7 @@
       ],
       "posted_at": "2026-12-20T21:59:32.172000",
       "first_seen_at": "2026-12-21T19:25:53.788759",
-      "last_seen_at": "2026-12-21T19:28:02.441481"
+      "last_seen_at": "2026-12-22T19:23:53.225550"
     },
     {
       "id": 1218910,
@@ -548,7 +881,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T20:59:25.576067"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1218656,
@@ -601,68 +934,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:44:42.558386",
-      "last_seen_at": "2026-12-21T20:47:27.914311"
-    },
-    {
-      "id": 1218203,
-      "title": "实习医药信息顾问",
-      "company": "Roche",
-      "brand": "Roche",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.roche.com/global/en/job/ROCHGLOBAL202612132997EXTERNALENGLOBAL/实习医药信息顾问",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": "医药代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": "在校大学生",
-      "major_requirement": "本科及以上学历，医药相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel、PPT、Word等办公应用软件",
-        "英语书写能力"
-      ],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T19:53:00.041103",
-      "last_seen_at": "2026-12-21T19:59:28.203038"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1218202,
       "title": "实习医药信息顾问",
       "company": "Roche",
       "brand": "Roche",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2KRIJ42tWEGy3rySrH4yFGRR.png",
       "company_tags": [
         "foreign"
       ],
@@ -709,14 +988,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:53:00.041103",
-      "last_seen_at": "2026-12-21T19:59:21.401320"
+      "last_seen_at": "2026-12-22T20:07:02.375905"
     },
     {
       "id": 1218201,
       "title": "实习医药信息顾问",
       "company": "Roche",
       "brand": "Roche",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2KRIJ42tWEGy3rySrH4yFGRR.png",
       "company_tags": [
         "foreign"
       ],
@@ -763,14 +1042,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:53:00.041103",
-      "last_seen_at": "2026-12-21T19:59:22.414340"
+      "last_seen_at": "2026-12-22T20:07:02.375905"
     },
     {
       "id": 1216109,
       "title": "日常实习-战略实习生-战略合作部【MJ021071】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c948f3e8c878fb3505d4327b1b32342641a20015e96ff70437b3921930031ad1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -819,7 +1098,7 @@
       ],
       "posted_at": "2026-12-18T10:59:34",
       "first_seen_at": "2026-12-18T20:42:23.450034",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1215891,
@@ -868,14 +1147,14 @@
       "skills": [],
       "posted_at": "2026-12-18T03:27:37",
       "first_seen_at": "2026-12-18T20:05:03.440288",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1215346,
       "title": "AI业务商务实习生",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -923,14 +1202,14 @@
       ],
       "posted_at": "2026-12-18T03:21:23.264000",
       "first_seen_at": "2026-12-18T19:21:04.443503",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1215347,
       "title": "AIOT GTM-2027届",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -983,14 +1262,14 @@
       ],
       "posted_at": "2026-12-18T02:42:52.849000",
       "first_seen_at": "2026-12-18T19:21:04.443503",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1216004,
       "title": "销售实习生（J107976）",
       "company": "百度",
       "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1040,14 +1319,14 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:26:35.755973",
-      "last_seen_at": "2026-12-21T20:14:58.562681"
+      "last_seen_at": "2026-12-22T20:21:01.748749"
     },
     {
       "id": 1215951,
       "title": "实习医药信息顾问",
       "company": "Roche",
       "brand": "Roche",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2KRIJ42tWEGy3rySrH4yFGRR.png",
       "company_tags": [
         "foreign"
       ],
@@ -1094,7 +1373,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:12:57.763254",
-      "last_seen_at": "2026-12-21T19:53:00.041103"
+      "last_seen_at": "2026-12-22T20:07:02.375905"
     },
     {
       "id": 1215947,
@@ -1146,14 +1425,14 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:16:43.800096",
-      "last_seen_at": "2026-12-21T20:13:12.589862"
+      "last_seen_at": "2026-12-22T20:25:02.266273"
     },
     {
       "id": 1214898,
       "title": "商务专员",
       "company": "灵猴机器人",
       "brand": "灵猴机器人",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Uo1Fa123STd188ONwVX6NQ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2G4V7r3X2g9v3qD9281Dt9Mi.png",
       "company_tags": [],
       "url": "https://linkhou.zhiye.com/campus/detail?jobAdId=78d87b51-1c8c-454a-b893-c7ab56848226",
       "status": "open",
@@ -1199,14 +1478,14 @@
       ],
       "posted_at": "2026-12-17T11:43:45",
       "first_seen_at": "2026-12-17T21:42:45.304125",
-      "last_seen_at": "2026-12-21T22:00:40.584959"
+      "last_seen_at": "2026-12-22T22:00:43.016350"
     },
     {
       "id": 1214863,
       "title": "济南-医疗器械销售实习生",
       "company": "北芯生命",
       "brand": "北芯生命",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LGFdN2ofyaw1TX9X944jkyS.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -1255,7 +1534,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:22:10",
       "first_seen_at": "2026-12-17T21:26:47.214173",
-      "last_seen_at": "2026-12-21T21:49:00.833361"
+      "last_seen_at": "2026-12-22T21:42:28.512726"
     },
     {
       "id": 1214207,
@@ -1314,14 +1593,14 @@
       ],
       "posted_at": "2026-12-17T03:38:11",
       "first_seen_at": "2026-12-17T19:52:32.851384",
-      "last_seen_at": "2026-12-21T19:59:26.037185"
+      "last_seen_at": "2026-12-22T20:15:28.745448"
     },
     {
       "id": 1214862,
       "title": "合肥-医疗器械销售实习生",
       "company": "北芯生命",
       "brand": "北芯生命",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LGFdN2ofyaw1TX9X944jkyS.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -1370,7 +1649,7 @@
       "skills": [],
       "posted_at": "2026-12-17T03:28:04",
       "first_seen_at": "2026-12-17T21:26:47.214173",
-      "last_seen_at": "2026-12-21T21:49:00.833361"
+      "last_seen_at": "2026-12-22T21:42:28.512726"
     },
     {
       "id": 1214136,
@@ -1420,7 +1699,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1211899,
@@ -1476,7 +1755,7 @@
       ],
       "posted_at": "2026-12-16T09:54:16",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1211999,
@@ -1522,7 +1801,7 @@
       ],
       "posted_at": "2026-12-16T08:05:35",
       "first_seen_at": "2026-12-16T20:16:33.859769",
-      "last_seen_at": "2026-12-21T20:07:01.094210"
+      "last_seen_at": "2026-12-22T20:04:45.438588"
     },
     {
       "id": 1212767,
@@ -1579,14 +1858,14 @@
       ],
       "posted_at": "2026-12-16T07:58:51",
       "first_seen_at": "2026-12-16T21:09:00.050905",
-      "last_seen_at": "2026-12-21T21:15:23.050932"
+      "last_seen_at": "2026-12-22T21:07:29.304457"
     },
     {
       "id": 1211957,
       "title": "金华中支团体业务部-实习生岗",
       "company": "中国太平",
       "brand": "中国太平",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
       "company_tags": [
         "soe",
         "listed"
@@ -1632,7 +1911,7 @@
       ],
       "posted_at": "2026-12-16T05:45:26",
       "first_seen_at": "2026-12-16T20:09:35.746787",
-      "last_seen_at": "2026-12-21T20:17:38.973089"
+      "last_seen_at": "2026-12-22T20:32:23.051508"
     },
     {
       "id": 1212238,
@@ -1683,14 +1962,14 @@
       "skills": [],
       "posted_at": "2026-12-16T02:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1211409,
       "title": "品牌销售规划及运营实习生",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -1734,14 +2013,14 @@
       ],
       "posted_at": "2026-12-16T01:12:31.876000",
       "first_seen_at": "2026-12-16T19:21:05.313095",
-      "last_seen_at": "2026-12-21T19:23:06.289709"
+      "last_seen_at": "2026-12-22T19:21:11.305789"
     },
     {
       "id": 1209879,
       "title": "团体业务部-实习生",
       "company": "太平人寿广东分公司",
       "brand": "中国太平",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
       "company_tags": [
         "soe",
         "listed"
@@ -1786,14 +2065,14 @@
       ],
       "posted_at": "2026-12-15T09:50:59",
       "first_seen_at": "2026-12-15T20:30:21.573135",
-      "last_seen_at": "2026-12-21T20:17:38.973089"
+      "last_seen_at": "2026-12-22T20:32:23.051508"
     },
     {
       "id": 1210160,
       "title": "券商销售实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1843,14 +2122,14 @@
       ],
       "posted_at": "2026-12-15T09:14:37",
       "first_seen_at": "2026-12-15T20:47:14.366969",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1210159,
       "title": "券商销售实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1900,14 +2179,14 @@
       ],
       "posted_at": "2026-12-15T09:14:37",
       "first_seen_at": "2026-12-15T20:47:14.366969",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1210161,
       "title": "银行渠道实习生（郑州）",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1957,14 +2236,14 @@
       ],
       "posted_at": "2026-12-15T09:14:31",
       "first_seen_at": "2026-12-15T20:47:14.366969",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1210649,
       "title": "BD实习生（达播媒介相关）",
       "company": "趣丸",
       "brand": "趣丸",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lXBRz3YEXeD2t7rpJ1fua3i.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3nTUXM3rAiMw43YahK27z0i5.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2012,14 +2291,14 @@
       ],
       "posted_at": "2026-12-15T07:52:24",
       "first_seen_at": "2026-12-15T21:09:25.992017",
-      "last_seen_at": "2026-12-21T21:15:37.936464"
+      "last_seen_at": "2026-12-22T21:07:47.611703"
     },
     {
       "id": 1210766,
       "title": "上海-医疗器械销售实习生",
       "company": "北芯生命",
       "brand": "北芯生命",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LGFdN2ofyaw1TX9X944jkyS.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -2068,14 +2347,14 @@
       "skills": [],
       "posted_at": "2026-12-15T06:57:58",
       "first_seen_at": "2026-12-15T21:44:50.006316",
-      "last_seen_at": "2026-12-21T21:49:00.833361"
+      "last_seen_at": "2026-12-22T21:42:28.512726"
     },
     {
       "id": 1210767,
       "title": "宁波-医疗器械销售实习生",
       "company": "北芯生命",
       "brand": "北芯生命",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LGFdN2ofyaw1TX9X944jkyS.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -2124,14 +2403,14 @@
       "skills": [],
       "posted_at": "2026-12-15T06:56:10",
       "first_seen_at": "2026-12-15T21:44:50.006316",
-      "last_seen_at": "2026-12-21T21:49:00.833361"
+      "last_seen_at": "2026-12-22T21:42:28.512726"
     },
     {
       "id": 1210768,
       "title": "杭州-医疗器械销售实习生",
       "company": "北芯生命",
       "brand": "北芯生命",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LGFdN2ofyaw1TX9X944jkyS.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -2180,7 +2459,7 @@
       "skills": [],
       "posted_at": "2026-12-15T06:55:06",
       "first_seen_at": "2026-12-15T21:44:50.006316",
-      "last_seen_at": "2026-12-21T21:49:00.833361"
+      "last_seen_at": "2026-12-22T21:42:28.512726"
     },
     {
       "id": 1209736,
@@ -2229,7 +2508,68 @@
       "skills": [],
       "posted_at": "2026-12-15T05:29:12",
       "first_seen_at": "2026-12-15T20:05:59.617224",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
+    },
+    {
+      "id": 1219928,
+      "title": "销售运营专员实习生-2027届",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7719471560977008959/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "销售行政/商务",
+      "category_l3": "销售运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "商务英语",
+        "市场营销"
+      ],
+      "graduation_requirement": "销售运营专员实习生-2027届\n本科及以上在读，国际贸易/市场营销/商务英语/数据分析等相关专业优先；",
+      "major_requirement": "本科及以上在读，国际贸易/市场营销/商务英语/数据分析等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "VLOOKUP",
+        "数据透视表",
+        "条件格式",
+        "英语读写流利"
+      ],
+      "posted_at": "2026-12-15T02:13:10.124000",
+      "first_seen_at": "2026-12-22T19:19:09.584974",
+      "last_seen_at": "2026-12-22T19:43:34.042499"
     },
     {
       "id": 1208036,
@@ -2278,14 +2618,14 @@
       ],
       "posted_at": "2026-12-15T00:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1210337,
       "title": "营业员实习生",
       "company": "华强方特（邯郸）旅游发展有限公司",
       "brand": "华强方特旅游发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3vJ3GR22FTzG11m1Ps4syTmd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kMoQl38Q0At2qoOZp2mRrkD.png",
       "company_tags": [
         "listed"
       ],
@@ -2328,14 +2668,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1206357,
       "title": "营销区域销售培训生/实习生-OTC吉林",
       "company": "中国华润有限",
       "brand": "华润",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rTbO91wkPZc3PIeJ039jtJ3.png",
       "company_tags": [
         "listed"
       ],
@@ -2413,7 +2753,7 @@
       ],
       "posted_at": "2026-12-14T05:24:45",
       "first_seen_at": "2026-12-14T19:11:18.885719",
-      "last_seen_at": "2026-12-21T19:13:30.446650"
+      "last_seen_at": "2026-12-22T19:13:27.582879"
     },
     {
       "id": 1207398,
@@ -2478,14 +2818,14 @@
       ],
       "posted_at": "2026-12-14T03:39:38",
       "first_seen_at": "2026-12-14T20:30:57.616760",
-      "last_seen_at": "2026-12-21T20:36:27.499896"
+      "last_seen_at": "2026-12-22T20:50:29.796264"
     },
     {
       "id": 1206909,
       "title": "售前解决方案实习生",
       "company": "商汤科技",
       "brand": "商汤科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YejAT1RjIjLWDU8g1pMHcx.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BdMVe1s4OJ02SOtvXLAEZD.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2548,7 +2888,7 @@
       ],
       "posted_at": "2026-12-14T02:03:04.739000",
       "first_seen_at": "2026-12-14T19:27:16.297894",
-      "last_seen_at": "2026-12-21T19:29:31.321646"
+      "last_seen_at": "2026-12-22T19:27:33.211521"
     },
     {
       "id": 1206318,
@@ -2610,7 +2950,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:07:25.261535",
-      "last_seen_at": "2026-12-21T19:06:57.616740"
+      "last_seen_at": "2026-12-22T19:06:41.941199"
     },
     {
       "id": 1205028,
@@ -2652,7 +2992,7 @@
       "skills": [],
       "posted_at": "2026-12-11T08:52:15",
       "first_seen_at": "2026-12-11T20:49:06.523461",
-      "last_seen_at": "2026-12-21T20:18:42.097657"
+      "last_seen_at": "2026-12-22T20:14:43.910376"
     },
     {
       "id": 1205584,
@@ -2708,14 +3048,14 @@
       ],
       "posted_at": "2026-12-11T08:32:42",
       "first_seen_at": "2026-12-11T22:01:20.940679",
-      "last_seen_at": "2026-12-21T21:15:23.050932"
+      "last_seen_at": "2026-12-22T21:07:29.304457"
     },
     {
       "id": 1204640,
       "title": "医药信息沟通专员实习生（2027届）-浙江",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -2761,14 +3101,14 @@
       "skills": [],
       "posted_at": "2026-12-11T06:46:06",
       "first_seen_at": "2026-12-11T20:02:09.462304",
-      "last_seen_at": "2026-12-21T19:44:30.890476"
+      "last_seen_at": "2026-12-22T19:42:23.051769"
     },
     {
       "id": 1204618,
       "title": "医药信息沟通专员实习生（2027届）-浙江",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -2814,14 +3154,14 @@
       "skills": [],
       "posted_at": "2026-12-11T06:46:06",
       "first_seen_at": "2026-12-11T19:58:36.033231",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1204643,
       "title": "医药信息沟通实习生-肿瘤-上海-2027届",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -2870,14 +3210,14 @@
       "skills": [],
       "posted_at": "2026-12-11T04:50:12",
       "first_seen_at": "2026-12-11T20:02:09.462304",
-      "last_seen_at": "2026-12-21T19:44:30.890476"
+      "last_seen_at": "2026-12-22T19:42:23.051769"
     },
     {
       "id": 1204623,
       "title": "医药信息沟通实习生-肿瘤-上海-2027届",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -2929,14 +3269,14 @@
       ],
       "posted_at": "2026-12-11T04:50:12",
       "first_seen_at": "2026-12-11T19:58:36.033231",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1204217,
       "title": "运营商销售管理-2027届",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -2992,14 +3332,14 @@
       ],
       "posted_at": "2026-12-10T22:50:16.898000",
       "first_seen_at": "2026-12-11T19:28:38.239026",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1207265,
       "title": "Sales Intern, JD",
       "company": "Philips",
       "brand": "Philips",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2NgskhVtlke3DE5nl8QkcD.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1xkxUH2iFrtq2hf2nQ4dYl3P.png",
       "company_tags": [
         "foreign"
       ],
@@ -3047,7 +3387,179 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-14T20:04:56.851796",
-      "last_seen_at": "2026-12-21T19:49:01.865795"
+      "last_seen_at": "2026-12-22T20:01:02.858407"
+    },
+    {
+      "id": 1206924,
+      "title": "业务员实习生",
+      "company": "中牧（上海）粮油有限公司",
+      "brand": "中牧粮油",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29ruiMLRfirY82zy1z2iHp.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230975934927213748",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "渠道销售",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "业务开发能力",
+        "沟通能力",
+        "饲料原料知识水平",
+        "客户需求、头寸及各个产品之间的替代情况",
+        "同行业同类饲料原料报价及销售节奏",
+        "商务处理能力",
+        "公司财务制度",
+        "港口库存及各家提货情况"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-14T19:29:11.411205",
+      "last_seen_at": "2026-12-22T21:16:21.376336"
+    },
+    {
+      "id": 1206639,
+      "title": "业务员实习生",
+      "company": "中牧（上海）粮油有限公司",
+      "brand": "中牧粮油",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29ruiMLRfirY82zy1z2iHp.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230975934927213748",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "销售专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "工作年限=应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "业务开发能力",
+        "沟通能力",
+        "饲料原料知识水平",
+        "客户需求、头寸及各个产品之间的替代情况",
+        "同行业同类饲料原料报价及销售节奏",
+        "商务处理能力",
+        "公司财务制度"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-14T19:19:30.984749",
+      "last_seen_at": "2026-12-22T21:17:33.581072"
+    },
+    {
+      "id": 1206323,
+      "title": "业务员实习生",
+      "company": "中牧（上海）粮油有限公司",
+      "brand": "中牧粮油",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29ruiMLRfirY82zy1z2iHp.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230975934927213748",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": "渠道销售",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "在校生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "业务开发能力",
+        "沟通能力",
+        "商务处理能力",
+        "饲料原料知识水平",
+        "客户需求、头寸及各个产品之间的替代情况",
+        "同行业同类饲料原料报价及销售节奏",
+        "公司财务制度"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-14T19:07:39.129726",
+      "last_seen_at": "2026-12-22T21:17:38.894191"
     },
     {
       "id": 1205353,
@@ -3100,14 +3612,14 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1203633,
       "title": "项目实习生-信用销售组-华南客户组(J20013)",
       "company": "中金公司",
       "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -3155,7 +3667,7 @@
       ],
       "posted_at": "2026-12-10T07:10:05",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-21T20:11:13.723019"
+      "last_seen_at": "2026-12-22T20:27:00.078613"
     },
     {
       "id": 1202408,
@@ -3212,14 +3724,14 @@
       ],
       "posted_at": "2026-12-10T02:40:42",
       "first_seen_at": "2026-12-10T20:34:27.204256",
-      "last_seen_at": "2026-12-21T20:15:16.969819"
+      "last_seen_at": "2026-12-22T20:52:44.982008"
     },
     {
       "id": 1203519,
       "title": "销售顾问实习生 别克 南汇",
       "company": "永达汽车",
       "brand": "永达汽车",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3XyyDNgaT4h4p9C7h2Ukaqk.png",
       "company_tags": [
         "listed"
       ],
@@ -3263,14 +3775,14 @@
       "skills": [],
       "posted_at": "2026-12-10T01:36:38",
       "first_seen_at": "2026-12-11T10:31:01.546294",
-      "last_seen_at": "2026-12-21T22:38:24.008988"
+      "last_seen_at": "2026-12-22T22:36:24.344315"
     },
     {
       "id": 1201778,
       "title": "业务实习生 - 广州",
       "company": "艾伯维",
       "brand": "艾伯维",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NqK374AGRTP4vtRv81sUEFe.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3SboOy2KcSWo1NcC6d1syfe4.png",
       "company_tags": [
         "foreign"
       ],
@@ -3314,14 +3826,14 @@
       "skills": [],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:13:52.432797",
-      "last_seen_at": "2026-12-21T19:17:06.600891"
+      "last_seen_at": "2026-12-22T19:19:08.476948"
     },
     {
       "id": 1201178,
       "title": "2027 Global Internship Program-Key Account Support(J24581)",
       "company": "金风科技",
       "brand": "金风科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4EE97A1CYqgn1Ngto01Af4xG.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/b9vD8rIVuQILIzn1zPkV1.png",
       "company_tags": [
         "listed"
       ],
@@ -3373,14 +3885,14 @@
       ],
       "posted_at": "2026-12-09T11:30:30",
       "first_seen_at": "2026-12-09T21:33:57.906543",
-      "last_seen_at": "2026-12-21T20:54:23.863763"
+      "last_seen_at": "2026-12-22T21:08:23.227921"
     },
     {
       "id": 1199882,
       "title": "BBU-镇痛麻醉-北京四办-27届-医药信息沟通专员",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -3426,7 +3938,7 @@
       "skills": [],
       "posted_at": "2026-12-09T09:53:56",
       "first_seen_at": "2026-12-09T19:58:55.902216",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1201282,
@@ -3484,14 +3996,14 @@
       ],
       "posted_at": "2026-12-09T02:47:56",
       "first_seen_at": "2026-12-09T21:50:06.812354",
-      "last_seen_at": "2026-12-21T20:48:39.765595"
+      "last_seen_at": "2026-12-22T20:44:44.428691"
     },
     {
       "id": 1199526,
       "title": "销售实习生（重庆光环）",
       "company": "阿维塔",
       "brand": "阿维塔",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12sHUY48HUypIKu0w3kOlez.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4ywygP41czxs3VeG252BZoon.png",
       "company_tags": [
         "unicorn"
       ],
@@ -3535,7 +4047,7 @@
       ],
       "posted_at": "2026-12-08T17:40:17.795000",
       "first_seen_at": "2026-12-09T19:37:15.253816",
-      "last_seen_at": "2026-12-21T19:27:29.851186"
+      "last_seen_at": "2026-12-22T19:25:26.503490"
     },
     {
       "id": 1201022,
@@ -3586,64 +4098,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:16:46.840735",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
-    },
-    {
-      "id": 1199943,
-      "title": "CLP EID",
-      "company": "GE HEALTHCARE",
-      "brand": "GE HEALTHCARE",
-      "company_logo_url": "https://latam.gehealthcare.com/etc.clientlibs/gehealthcare/clientlibs/clientlib-site/resources/favicons/favicon.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050792EXTERNALENGLOBAL/CLP-EID",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "销售",
-      "subcategory": "销售",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "Bachelor's degree or higher (graduating by the July of 2027) with a GPA in the top 30%.",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unknown",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "communication and problem-solving skills",
-        "analytical and processing abilities",
-        "team collaboration skills",
-        "English speaking and writing skills",
-        "interpersonal skills"
-      ],
-      "posted_at": "2026-12-08T16:00:00",
-      "first_seen_at": "2026-12-09T20:01:20.832404",
-      "last_seen_at": "2026-12-21T19:51:24.611171"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1198731,
@@ -3717,14 +4172,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:01:14.410452",
-      "last_seen_at": "2026-12-21T19:07:14.609503"
+      "last_seen_at": "2026-12-22T19:09:24.625019"
     },
     {
       "id": 1198644,
       "title": "销售支持",
       "company": "同程旅行",
       "brand": "同程旅行",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2msizwRFnxazT1i91MQ6ka.png",
       "company_tags": [
         "internet",
         "listed"
@@ -3781,14 +4236,14 @@
       ],
       "posted_at": "2026-12-08T10:08:11",
       "first_seen_at": "2026-12-08T21:25:02.638939",
-      "last_seen_at": "2026-12-21T20:40:48.163092"
+      "last_seen_at": "2026-12-22T21:14:22.685674"
     },
     {
       "id": 1197470,
       "title": "实习生 - 商务发展部",
       "company": "希尔顿",
       "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ZYMoH30qw9u49bWXa2gHDAL.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
       "company_tags": [
         "foreign"
       ],
@@ -3832,14 +4287,14 @@
       ],
       "posted_at": "2026-12-08T10:06:50",
       "first_seen_at": "2026-12-08T19:56:54.428057",
-      "last_seen_at": "2026-12-21T21:30:48.574917"
+      "last_seen_at": "2026-12-22T21:30:48.183966"
     },
     {
       "id": 1198638,
       "title": "TRAINEE: Global Transaction Banking",
       "company": "Societe Generale",
       "brand": "Societe Generale",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TDYpzH4jrpUpmqz33y06S.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fTj0z17EvYQ1Kdha32lGxSJ.png",
       "company_tags": [
         "foreign",
         "listed"
@@ -3880,14 +4335,14 @@
       ],
       "posted_at": "2026-12-08T05:00:00",
       "first_seen_at": "2026-12-08T21:21:59.201579",
-      "last_seen_at": "2026-12-21T20:59:17.224218"
+      "last_seen_at": "2026-12-22T20:36:52.354572"
     },
     {
       "id": 1197536,
       "title": "实习医药信息顾问",
       "company": "Roche",
       "brand": "Roche",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2KRIJ42tWEGy3rySrH4yFGRR.png",
       "company_tags": [
         "foreign"
       ],
@@ -3934,120 +4389,14 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:55:51.708312",
-      "last_seen_at": "2026-12-21T19:53:00.041103"
-    },
-    {
-      "id": 1197433,
-      "title": "CLP EID",
-      "company": "GE HEALTHCARE",
-      "brand": "GE HEALTHCARE",
-      "company_logo_url": "https://latam.gehealthcare.com/etc.clientlibs/gehealthcare/clientlibs/clientlib-site/resources/favicons/favicon.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050638EXTERNALENGLOBAL/CLP-EID",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "Bachelor's degree or higher (graduating by the July of 2027) with a GPA in the top 30%.",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unknown",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "communication and problem-solving skills",
-        "analytical and processing abilities",
-        "team collaboration skills",
-        "English speaking and writing skills",
-        "interpersonal skills"
-      ],
-      "posted_at": "2026-12-07T16:00:00",
-      "first_seen_at": "2026-12-08T19:52:22.520230",
-      "last_seen_at": "2026-12-21T19:51:24.611171"
-    },
-    {
-      "id": 1196740,
-      "title": "市场销售实习生",
-      "company": "万豪",
-      "brand": "万豪",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/b4430b04-05a1-4a6b-b1a8-20f5926f9ce7",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "销售",
-      "subcategory": "销售行政/商务",
-      "category_l3": "销售助理",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2,
-      "salary_max": 3,
-      "skills": [],
-      "posted_at": "2026-12-07T08:45:27",
-      "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:07:02.375905"
     },
     {
       "id": 1196158,
       "title": "【Intern】销售支持实习生",
       "company": "均胜电子",
       "brand": "均胜电子",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Tr2YV4sISCrTxGcs48eF8D.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4091,60 +4440,7 @@
       ],
       "posted_at": "2026-12-07T06:43:35",
       "first_seen_at": "2026-12-07T21:10:58.860352",
-      "last_seen_at": "2026-12-21T19:53:02.612564"
-    },
-    {
-      "id": 1194732,
-      "title": "小米汽车-零售顾问实习生-景枫",
-      "company": "小米集团",
-      "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://mi.jobs.feishu.cn/internship/position/7716529269295597843/detail",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "销售",
-      "subcategory": "汽车销售",
-      "category_l3": "汽车销售",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "工商管理",
-        "市场营销"
-      ],
-      "graduation_requirement": "本科及以上学历在校生,汽车、市场营销、工商管理等相关专业优先",
-      "major_requirement": "汽车、市场营销、工商管理等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-07T04:03:00.437000",
-      "first_seen_at": "2026-12-07T19:29:24.385280",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:51:06.418509"
     },
     {
       "id": 1197735,
@@ -4194,7 +4490,7 @@
       "skills": [],
       "posted_at": "2026-12-07T02:23:08",
       "first_seen_at": "2026-12-08T20:16:08.099916",
-      "last_seen_at": "2026-12-21T21:27:11.783086"
+      "last_seen_at": "2026-12-22T21:20:52.759743"
     },
     {
       "id": 1196399,
@@ -4250,7 +4546,7 @@
       ],
       "posted_at": "2026-12-07T02:14:06",
       "first_seen_at": "2026-12-08T19:04:42.555968",
-      "last_seen_at": "2026-12-21T20:38:22.756991"
+      "last_seen_at": "2026-12-22T20:52:22.228540"
     },
     {
       "id": 1192563,
@@ -4303,14 +4599,14 @@
       ],
       "posted_at": "2026-12-04T03:13:15",
       "first_seen_at": "2026-12-04T20:15:20.430120",
-      "last_seen_at": "2026-12-21T20:38:38.637006"
+      "last_seen_at": "2026-12-22T20:52:38.348868"
     },
     {
       "id": 1192809,
       "title": "【Intern】商务拓展实习生",
       "company": "均胜电子",
       "brand": "均胜电子",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Tr2YV4sISCrTxGcs48eF8D.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4350,7 +4646,7 @@
       ],
       "posted_at": "2026-12-04T01:00:14",
       "first_seen_at": "2026-12-04T20:29:01.427033",
-      "last_seen_at": "2026-12-21T19:53:02.612564"
+      "last_seen_at": "2026-12-22T19:51:06.418509"
     },
     {
       "id": 1191676,
@@ -4406,7 +4702,7 @@
       ],
       "posted_at": "2026-12-03T20:30:54.393000",
       "first_seen_at": "2026-12-04T19:01:21.672207",
-      "last_seen_at": "2026-12-21T19:01:46.768129"
+      "last_seen_at": "2026-12-22T19:01:53.544275"
     },
     {
       "id": 1185322,
@@ -4463,7 +4759,7 @@
       ],
       "posted_at": "2026-12-03T08:25:09",
       "first_seen_at": "2026-12-03T16:22:22.356548",
-      "last_seen_at": "2026-12-21T21:15:23.050932"
+      "last_seen_at": "2026-12-22T21:07:29.304457"
     },
     {
       "id": 1187914,
@@ -4514,7 +4810,7 @@
       ],
       "posted_at": "2026-12-03T02:25:49",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1186246,
@@ -4572,7 +4868,7 @@
       ],
       "posted_at": "2026-12-02T19:05:15.777000",
       "first_seen_at": "2026-12-03T16:38:27.243270",
-      "last_seen_at": "2026-12-21T19:27:25.525780"
+      "last_seen_at": "2026-12-22T19:25:22.465936"
     },
     {
       "id": 1185704,
@@ -4623,14 +4919,14 @@
       ],
       "posted_at": "2026-12-02T08:42:08",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1191439,
       "title": "AI销售工程师(J13862)",
       "company": "深圳市智显机器人科技有限公司",
       "brand": "深圳市智显机器人科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qDwea2dTw2UL5lrC3iabEf.png",
       "company_tags": [
         "listed"
       ],
@@ -4681,7 +4977,7 @@
       ],
       "posted_at": "2026-12-02T03:24:50",
       "first_seen_at": "2026-12-03T19:51:58.089457",
-      "last_seen_at": "2026-12-21T22:18:44.769867"
+      "last_seen_at": "2026-12-22T22:18:23.677953"
     },
     {
       "id": 1185323,
@@ -4737,70 +5033,14 @@
       ],
       "posted_at": "2026-12-02T02:38:20",
       "first_seen_at": "2026-12-03T16:22:22.356548",
-      "last_seen_at": "2026-12-21T21:15:23.050932"
-    },
-    {
-      "id": 1185324,
-      "title": "医药业务实习生-广州",
-      "company": "拜尔(ADR)",
-      "brand": "拜尔",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TYJ5yI7TnC3ys79h3O8B5B.png",
-      "company_tags": [
-        "foreign",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bayer/148388#/job/46f2cb08-fe8d-4f09-9b2c-4b2494f6a105",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": "医药代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学",
-        "药学"
-      ],
-      "graduation_requirement": "本科/研究生在读",
-      "major_requirement": "医学、药学相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI 工具",
-        "常用的 MS Office（Word / Excel / PPT）"
-      ],
-      "posted_at": "2026-12-01T07:56:56",
-      "first_seen_at": "2026-12-03T16:22:22.356548",
-      "last_seen_at": "2026-12-21T21:15:23.050932"
+      "last_seen_at": "2026-12-22T21:07:29.304457"
     },
     {
       "id": 1190662,
       "title": "实习生（职能-业务方向）",
       "company": "顺丰",
       "brand": "顺丰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGRLy2BJ7hf1xKdLW4byA9u.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TzfG745CcmL2zwSEZ2caJZb.png",
       "company_tags": [
         "listed"
       ],
@@ -4857,7 +5097,7 @@
       ],
       "posted_at": "2026-12-01T01:37:46",
       "first_seen_at": "2026-12-03T18:57:57.330112",
-      "last_seen_at": "2026-12-21T20:35:13.803792"
+      "last_seen_at": "2026-12-22T20:41:07.966387"
     },
     {
       "id": 1183525,
@@ -4911,14 +5151,14 @@
       ],
       "posted_at": "2026-12-01T01:05:53.794809",
       "first_seen_at": "2026-11-30T22:26:30.503765",
-      "last_seen_at": "2026-12-21T21:36:26.320038"
+      "last_seen_at": "2026-12-22T21:30:26.853549"
     },
     {
       "id": 1184397,
       "title": "餐饮渠道拓展实习生",
       "company": "上海豫园旅游商城（集团）股份有限公司",
       "brand": "上海豫园旅游商城",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3DiwR71XCfy14vkjuJ1EOxtL.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1jLKCn3WoKz52VQh3J3ZFzb8.png",
       "company_tags": [
         "listed"
       ],
@@ -4962,7 +5202,7 @@
       ],
       "posted_at": "2026-11-30T23:26:19.147000",
       "first_seen_at": "2026-12-03T16:09:09.340361",
-      "last_seen_at": "2026-12-21T19:12:39.804253"
+      "last_seen_at": "2026-12-22T19:10:35.331796"
     },
     {
       "id": 1189024,
@@ -5011,7 +5251,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188163,
@@ -5060,14 +5300,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1181217,
       "title": "客户管理岗实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -5115,14 +5355,14 @@
       ],
       "posted_at": "2026-11-30T15:56:12",
       "first_seen_at": "2026-11-30T19:12:27.519117",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1183287,
       "title": "技术销售储备（魔方-深圳）",
       "company": "联软科技",
       "brand": "联软科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UAQS71VwOUX2IfJ682oZmDW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1krdS03wlSXTJWFx94ElZih.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -5171,14 +5411,14 @@
       ],
       "posted_at": "2026-11-30T15:41:19",
       "first_seen_at": "2026-11-30T21:50:01.114780",
-      "last_seen_at": "2026-12-21T20:11:06.402953"
+      "last_seen_at": "2026-12-22T20:08:02.984336"
     },
     {
       "id": 1183288,
       "title": "技术销售储备（魔方-上海）",
       "company": "联软科技",
       "brand": "联软科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UAQS71VwOUX2IfJ682oZmDW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1krdS03wlSXTJWFx94ElZih.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -5228,14 +5468,14 @@
       ],
       "posted_at": "2026-11-30T15:41:09",
       "first_seen_at": "2026-11-30T21:50:01.114780",
-      "last_seen_at": "2026-12-21T20:11:06.402953"
+      "last_seen_at": "2026-12-22T20:08:02.984336"
     },
     {
       "id": 1183289,
       "title": "技术销售储备（魔方-广州）",
       "company": "联软科技",
       "brand": "联软科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UAQS71VwOUX2IfJ682oZmDW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1krdS03wlSXTJWFx94ElZih.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -5284,7 +5524,7 @@
       ],
       "posted_at": "2026-11-30T15:40:58",
       "first_seen_at": "2026-11-30T21:50:01.114780",
-      "last_seen_at": "2026-12-21T20:11:06.402953"
+      "last_seen_at": "2026-12-22T20:08:02.984336"
     },
     {
       "id": 1183373,
@@ -5337,7 +5577,7 @@
       ],
       "posted_at": "2026-11-30T14:48:52",
       "first_seen_at": "2026-11-30T22:06:27.110405",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
+      "last_seen_at": "2026-12-22T21:10:48.353618"
     },
     {
       "id": 1182986,
@@ -5391,7 +5631,7 @@
       ],
       "posted_at": "2026-11-30T13:10:08.619000",
       "first_seen_at": "2026-11-30T21:25:12.246272",
-      "last_seen_at": "2026-12-21T19:09:37.260729"
+      "last_seen_at": "2026-12-22T19:07:34.021500"
     },
     {
       "id": 1182184,
@@ -5447,7 +5687,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T20:29:25.592522",
-      "last_seen_at": "2026-12-21T19:07:14.609503"
+      "last_seen_at": "2026-12-22T19:09:24.625019"
     },
     {
       "id": 1182182,
@@ -5502,7 +5742,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T20:29:25.592522",
-      "last_seen_at": "2026-12-21T19:07:14.609503"
+      "last_seen_at": "2026-12-22T19:09:24.625019"
     },
     {
       "id": 1182181,
@@ -5564,14 +5804,14 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T20:29:25.592522",
-      "last_seen_at": "2026-12-21T19:07:14.609503"
+      "last_seen_at": "2026-12-22T19:09:24.625019"
     },
     {
       "id": 1178877,
       "title": "实习生 - 商务发展部",
       "company": "希尔顿",
       "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ZYMoH30qw9u49bWXa2gHDAL.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
       "company_tags": [
         "foreign"
       ],
@@ -5620,7 +5860,7 @@
       ],
       "posted_at": "2026-11-27T18:14:15",
       "first_seen_at": "2026-11-27T21:59:03.639653",
-      "last_seen_at": "2026-12-21T21:30:48.574917"
+      "last_seen_at": "2026-12-22T21:30:48.183966"
     },
     {
       "id": 1176485,
@@ -5676,14 +5916,14 @@
       ],
       "posted_at": "2026-11-27T14:58:05",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1177473,
       "title": "实习生（客户经理方向）",
       "company": "顺丰",
       "brand": "顺丰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGRLy2BJ7hf1xKdLW4byA9u.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TzfG745CcmL2zwSEZ2caJZb.png",
       "company_tags": [
         "listed"
       ],
@@ -5746,14 +5986,14 @@
       ],
       "posted_at": "2026-11-27T14:02:38",
       "first_seen_at": "2026-11-27T19:40:43.848150",
-      "last_seen_at": "2026-12-21T20:35:13.803792"
+      "last_seen_at": "2026-12-22T20:41:07.966387"
     },
     {
       "id": 1177791,
       "title": "TRAINEE: Equity Derivatives Flow Sales Assistant",
       "company": "Societe Generale",
       "brand": "Societe Generale",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TDYpzH4jrpUpmqz33y06S.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fTj0z17EvYQ1Kdha32lGxSJ.png",
       "company_tags": [
         "foreign",
         "listed"
@@ -5794,14 +6034,14 @@
       ],
       "posted_at": "2026-11-27T13:00:00",
       "first_seen_at": "2026-11-27T19:54:17.387998",
-      "last_seen_at": "2026-12-21T20:59:17.224218"
+      "last_seen_at": "2026-12-22T20:36:52.354572"
     },
     {
       "id": 1176964,
       "title": "销售实习生",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -5906,7 +6146,7 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-21T20:35:37.179764"
+      "last_seen_at": "2026-12-22T20:32:37.006214"
     },
     {
       "id": 1178518,
@@ -5955,7 +6195,7 @@
       "skills": [],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-21T20:35:37.179764"
+      "last_seen_at": "2026-12-22T20:32:37.006214"
     },
     {
       "id": 1178439,
@@ -6010,7 +6250,7 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-21T21:48:29.415409"
+      "last_seen_at": "2026-12-22T20:32:37.006214"
     },
     {
       "id": 1178331,
@@ -6061,14 +6301,14 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-21T20:35:37.179764"
+      "last_seen_at": "2026-12-22T20:32:37.006214"
     },
     {
       "id": 1176960,
       "title": "销售实习生",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -6121,7 +6361,7 @@
       "title": "商务实习生",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -6232,14 +6472,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T19:07:36.608473",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1176403,
       "title": "门店销售助理（实习）(J10155)",
       "company": "广之旅",
       "brand": "广之旅",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/sErtF2gspHS4eUmD41aIqu4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2tNQUyGY3jt1TQUvQ1x3A1V.png",
       "company_tags": [
         "soe"
       ],
@@ -6287,14 +6527,14 @@
       ],
       "posted_at": "2026-11-26T16:36:19",
       "first_seen_at": "2026-11-26T23:23:58.353976",
-      "last_seen_at": "2026-12-21T21:58:44.666446"
+      "last_seen_at": "2026-12-22T21:59:40.696543"
     },
     {
       "id": 1176319,
       "title": "医药信息沟通实习生(J11328)",
       "company": "康希诺生物股份公司",
       "brand": "康希诺生物",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Wyav322QSwt1MVFo2FOBo6.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/10xPq1DgmM828lIO12B7mnA.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -6346,14 +6586,14 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T23:10:04.458600",
-      "last_seen_at": "2026-12-21T19:39:37.189235"
+      "last_seen_at": "2026-12-22T19:22:32.374491"
     },
     {
       "id": 1176317,
       "title": "医药信息沟通实习生(J11311)",
       "company": "康希诺生物股份公司",
       "brand": "康希诺生物",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Wyav322QSwt1MVFo2FOBo6.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/10xPq1DgmM828lIO12B7mnA.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -6397,14 +6637,14 @@
       "skills": [],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T23:10:04.458600",
-      "last_seen_at": "2026-12-21T19:39:37.189235"
+      "last_seen_at": "2026-12-22T19:22:32.374491"
     },
     {
       "id": 1176313,
       "title": "医药信息沟通实习生(J11323)",
       "company": "康希诺生物股份公司",
       "brand": "康希诺生物",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Wyav322QSwt1MVFo2FOBo6.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/10xPq1DgmM828lIO12B7mnA.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -6457,14 +6697,14 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T23:10:04.458600",
-      "last_seen_at": "2026-12-21T19:39:37.189235"
+      "last_seen_at": "2026-12-22T19:22:32.374491"
     },
     {
       "id": 1176312,
       "title": "医药信息沟通实习生(J11191)",
       "company": "康希诺生物股份公司",
       "brand": "康希诺生物",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Wyav322QSwt1MVFo2FOBo6.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/10xPq1DgmM828lIO12B7mnA.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -6517,14 +6757,14 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T23:10:04.458600",
-      "last_seen_at": "2026-12-21T19:39:37.189235"
+      "last_seen_at": "2026-12-22T19:22:32.374491"
     },
     {
       "id": 1175418,
       "title": "销售顾问（实习生）",
       "company": "南京国免机场出境免税品有限公司",
       "brand": "南京国免机场出境免税品",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KOtfi1wKFoeoRoMJ12FmFF.png",
       "company_tags": [
         "soe"
       ],
@@ -6566,14 +6806,14 @@
       "skills": [],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:51:26.570573",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1175397,
       "title": "销售顾问（实习生）",
       "company": "南京国免机场出境免税品有限公司",
       "brand": "南京国免机场出境免税品",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KOtfi1wKFoeoRoMJ12FmFF.png",
       "company_tags": [
         "soe"
       ],
@@ -6615,7 +6855,7 @@
       "skills": [],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T20:42:35.969816",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1170174,
@@ -6667,14 +6907,14 @@
       ],
       "posted_at": "2026-11-25T11:56:14",
       "first_seen_at": "2026-11-25T19:00:17.248059",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1171861,
       "title": "大客户销售",
       "company": "卡奥斯",
       "brand": "卡奥斯",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cEcIk1svCIo4EIlot4AvePW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EAdxQ2GasX9NZJCm1dGc0G.png",
       "company_tags": [
         "unicorn"
       ],
@@ -6721,7 +6961,7 @@
       ],
       "posted_at": "2026-11-25T07:26:47",
       "first_seen_at": "2026-11-25T20:15:21.867947",
-      "last_seen_at": "2026-12-21T20:41:11.157954"
+      "last_seen_at": "2026-12-22T19:05:14.001380"
     },
     {
       "id": 1172741,
@@ -6778,7 +7018,7 @@
       ],
       "posted_at": "2026-11-25T06:30:10.860000",
       "first_seen_at": "2026-11-25T21:25:22.250400",
-      "last_seen_at": "2026-12-21T19:02:23.627850"
+      "last_seen_at": "2026-12-22T19:02:29.962098"
     },
     {
       "id": 1171031,
@@ -6835,7 +7075,7 @@
       "skills": [],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:04:12.458945",
-      "last_seen_at": "2026-12-21T19:19:11.586125"
+      "last_seen_at": "2026-12-22T19:29:10.391505"
     },
     {
       "id": 1171030,
@@ -6894,7 +7134,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:04:12.458945",
-      "last_seen_at": "2026-12-21T19:19:11.586125"
+      "last_seen_at": "2026-12-22T19:29:10.391505"
     },
     {
       "id": 1167681,
@@ -6948,14 +7188,14 @@
       ],
       "posted_at": "2026-11-24T05:40:46.212000",
       "first_seen_at": "2026-11-24T19:19:05.443697",
-      "last_seen_at": "2026-12-21T20:01:02.210508"
+      "last_seen_at": "2026-12-22T19:57:00.811943"
     },
     {
       "id": 1197193,
       "title": "校招实习-乐道顾问-大理",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -7006,14 +7246,14 @@
       ],
       "posted_at": "2026-11-24T02:43:44.141000",
       "first_seen_at": "2026-12-08T19:35:28.534481",
-      "last_seen_at": "2026-12-21T19:25:53.788759"
+      "last_seen_at": "2026-12-22T19:23:53.225550"
     },
     {
       "id": 1197095,
       "title": "校招实习-乐道顾问-大理",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -7066,14 +7306,14 @@
       ],
       "posted_at": "2026-11-24T02:43:44.141000",
       "first_seen_at": "2026-12-08T19:33:09.772840",
-      "last_seen_at": "2026-12-21T19:25:02.393385"
+      "last_seen_at": "2026-12-22T19:23:02.636438"
     },
     {
       "id": 1197196,
       "title": "校招实习-蔚来顾问-大理",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -7124,7 +7364,7 @@
       ],
       "posted_at": "2026-11-24T02:40:12.289000",
       "first_seen_at": "2026-12-08T19:35:28.534481",
-      "last_seen_at": "2026-12-21T19:25:53.788759"
+      "last_seen_at": "2026-12-22T19:23:53.225550"
     },
     {
       "id": 1167460,
@@ -7177,157 +7417,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:06:51.704082",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
-    },
-    {
-      "id": 1163339,
-      "title": "市场销售部实习生 Sales & Marketing Trainee",
-      "company": "万豪",
-      "brand": "万豪",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/a777bfa8-95f1-4018-bdc9-a9970d56d0d8",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "销售",
-      "subcategory": "销售行政/商务",
-      "category_l3": "销售助理",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2,
-      "salary_max": 3,
-      "skills": [],
-      "posted_at": "2026-11-23T15:49:01",
-      "first_seen_at": "2026-11-23T19:00:18.917733",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
-    },
-    {
-      "id": 1165973,
-      "title": "温州中支服务拓展部-实习生岗",
-      "company": "中国太平",
-      "brand": "中国太平",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://cntaiping.zhiye.com/intern/detail?jobAdId=d71a7cdc-1e36-4918-bdca-52073a62299e",
-      "status": "open",
-      "cities": [
-        "温州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "温州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "销售",
-      "subcategory": "销售行政/商务",
-      "category_l3": "销售助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科及以上学历在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "基础办公软件操作能力"
-      ],
-      "posted_at": "2026-11-23T10:31:15",
-      "first_seen_at": "2026-11-23T21:54:23.636202",
-      "last_seen_at": "2026-12-21T20:17:38.973089"
-    },
-    {
-      "id": 1163623,
-      "title": "学科增长顾问实习生",
-      "company": "好未来集团",
-      "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://job.tal.com/campus/kg8Meh/positions/036654f1-bbdc-4c8c-9fd1-f0da8f47d70b",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "销售",
-      "subcategory": "教培销售",
-      "category_l3": "课程顾问",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T10:04:01",
-      "first_seen_at": "2026-11-23T19:03:19.690526",
-      "last_seen_at": "2026-12-11T22:25:01.934988"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     }
   ]
 }
