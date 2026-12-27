@@ -1,8 +1,8 @@
 # 2027 销售实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的销售方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **135** 个，每天自动更新。
+最近 30 天企业官网新发布的销售方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **123** 个，每天自动更新。
 
-最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>135</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/sales.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_sales_internship">锦鲤求职 · 销售实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>123</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/sales.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_sales_internship">锦鲤求职 · 销售实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/sales.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_sales_internship">
@@ -30,10 +30,10 @@
 
 ## 目录
 
-- [销售行政/商务](#销售行政商务)（61）
+- [销售行政/商务](#销售行政商务)（53）
 - [医疗销售](#医疗销售)（30）
-- [销售](#销售)（22）
-- [金融销售](#金融销售)（9）
+- [销售](#销售)（19）
+- [金融销售](#金融销售)（8）
 - [外贸销售](#外贸销售)（4）
 - [汽车销售](#汽车销售)（4）
 - [服务业销售](#服务业销售)（3）
@@ -96,14 +96,6 @@
 | **云南省贵金属新材料控股集团** | **[销售助理-实习生](https://jinliqiuzhi.com/jobs/1189024.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 昆明 | 2026-12-01 | — |
 | **交通运输信息安全中心** | **[招投标实习生](https://jinliqiuzhi.com/jobs/1188163.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-12-01 | — |
 | **泰康** | **[财富销售华北团队实习生(J71912)](https://jinliqiuzhi.com/jobs/1183373.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-11-30 | — |
-| **希尔顿** | **[实习生 - 商务发展部](https://jinliqiuzhi.com/jobs/1178877.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 重庆 | 2026-11-28 | — |
-| **Renaissance Suzhou Hotel** | **[GC Voyager - Sales & Marketing - Renaissance Suzhou Hotel](https://jinliqiuzhi.com/jobs/1176485.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 苏州 | 2026-11-27 | — |
-| **SGS中国** | **[农产食品部业务助理实习生](https://jinliqiuzhi.com/jobs/1178535.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 宁波 | 2026-11-27 | — |
-| ↳ | **[销售助理实习生](https://jinliqiuzhi.com/jobs/1178518.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 广州 | 2026-11-27 | — |
-| ↳ | **[食品检测业务助理实习生](https://jinliqiuzhi.com/jobs/1178439.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 上海 | 2026-11-27 | — |
-| ↳ | **[管理与保证服务部销售助理实习生](https://jinliqiuzhi.com/jobs/1178331.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 上海 | 2026-11-27 | — |
-| **好未来集团** | **[商务实习生](https://jinliqiuzhi.com/jobs/1176959.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-11-27 | — |
-| **小红书** | **[客户运营实习生](https://jinliqiuzhi.com/jobs/1177130.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 上海 | 2026-11-27 | — |
 
 ## 医疗销售
 
@@ -163,9 +155,6 @@
 | ↳ | **[技术销售储备（魔方-上海）](https://jinliqiuzhi.com/jobs/1183288.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 上海 | 2026-11-30 | — |
 | ↳ | **[技术销售储备（魔方-广州）](https://jinliqiuzhi.com/jobs/1183289.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 广州 | 2026-11-30 | — |
 | **华润三九** | **[营销区域销售培训生/实习生-专品安徽](https://jinliqiuzhi.com/jobs/1182184.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 合肥 | 2026-11-30 | — |
-| **顺丰** | **[实习生（客户经理方向）](https://jinliqiuzhi.com/jobs/1177473.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 济南、太原、武汉 | 2026-11-27 | — |
-| **好未来集团** | **[销售实习生](https://jinliqiuzhi.com/jobs/1176964.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 济南 | 2026-11-27 | — |
-| ↳ | **[销售实习生](https://jinliqiuzhi.com/jobs/1176960.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 济南 | 2026-11-27 | — |
 
 ## 金融销售
 
@@ -179,7 +168,6 @@
 | ↳ | **[银行渠道实习生（郑州）](https://jinliqiuzhi.com/jobs/1210161.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%87%91%E8%9E%8D%E9%94%80%E5%94%AE)** | 郑州 | 2026-12-15 | — |
 | **中金公司** | **[项目实习生-信用销售组-华南客户组(J20013)](https://jinliqiuzhi.com/jobs/1203633.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%87%91%E8%9E%8D%E9%94%80%E5%94%AE)** | 上海 | 2026-12-10 | — |
 | **Societe Generale** | **[TRAINEE: Global Transaction Banking](https://jinliqiuzhi.com/jobs/1198638.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%87%91%E8%9E%8D%E9%94%80%E5%94%AE)** | — | 2026-12-08 | — |
-| ↳ | **[TRAINEE: Equity Derivatives Flow Sales Assistant](https://jinliqiuzhi.com/jobs/1177791.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%87%91%E8%9E%8D%E9%94%80%E5%94%AE)** | — | 2026-11-27 | — |
 
 ## 外贸销售
 
