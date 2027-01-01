@@ -1,8 +1,8 @@
 # 2027 销售实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的销售方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **118** 个，每天自动更新。
+最近 30 天企业官网新发布的销售方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **121** 个，每天自动更新。
 
-最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>118</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/sales.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_sales_internship">锦鲤求职 · 销售实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>121</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/sales.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_sales_internship">锦鲤求职 · 销售实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/sales.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_sales_internship">
@@ -30,19 +30,23 @@
 
 ## 目录
 
-- [销售行政/商务](#销售行政商务)（49）
-- [医疗销售](#医疗销售)（31）
-- [销售](#销售)（15）
+- [销售行政/商务](#销售行政商务)（51）
+- [医疗销售](#医疗销售)（32）
+- [销售](#销售)（17）
 - [金融销售](#金融销售)（7）
 - [外贸销售](#外贸销售)（6）
 - [广告/会展销售](#广告会展销售)（4）
-- [服务业销售](#服务业销售)（3）
 - [汽车销售](#汽车销售)（3）
+- [服务业销售](#服务业销售)（1）
 
 ## 销售行政/商务
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中金公司** | **[项目实习生-结构化销售组-机构销售北京(J20062)](https://jinliqiuzhi.com/jobs/1233574.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-12-31 | — |
+| ↳ | **[项目实习生-结构化销售组-机构销售上海(J20064)](https://jinliqiuzhi.com/jobs/1233575.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 上海 | 2026-12-31 | — |
+| ↳ | **[项目实习生-结构化销售组-机构销售深圳(J20063)](https://jinliqiuzhi.com/jobs/1233577.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 深圳 | 2026-12-31 | — |
+| **影石Insta360** | **[海外销售运营实习生（东南亚）](https://jinliqiuzhi.com/jobs/1232986.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 深圳 | 2026-12-31 | — |
 | **滴滴** | **[日常实习—商务实习生—能源事业群【MJ021146】](https://jinliqiuzhi.com/jobs/1230481.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 杭州 | 2026-12-29 | — |
 | **国投科技创新** | **[销售岗（实习生）](https://jinliqiuzhi.com/jobs/1229413.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-12-29 | — |
 | **金山云** | **[销售经理实习生(J19370)](https://jinliqiuzhi.com/jobs/1228967.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-12-28 | — |
@@ -76,13 +80,11 @@
 | **北京华丞电子** | **[半导体销售工程师实习生](https://jinliqiuzhi.com/jobs/1214207.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-12-17 | — |
 | **成都百兴世纪人力资源管理** | **[招投标助理/实习生](https://jinliqiuzhi.com/jobs/1214136.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 成都 | 2026-12-17 | — |
 | **Sheraton Grand Xishuangbanna Hotel** | **[市场销售实习生 Trainee](https://jinliqiuzhi.com/jobs/1211899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 西双版纳傣族自治州 | 2026-12-16 | — |
-| **蔚来** | **[品牌销售规划及运营实习生](https://jinliqiuzhi.com/jobs/1211409.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 上海 | 2026-12-16 | — |
 | **中国太平** | **[团体业务部-实习生](https://jinliqiuzhi.com/jobs/1209879.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 广州 | 2026-12-15 | — |
 | **Shanghai Marriott Hotel Pudong East** | **[销售部实习生](https://jinliqiuzhi.com/jobs/1209736.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 上海 | 2026-12-15 | — |
 | **小米** | **[销售运营专员实习生-2027届](https://jinliqiuzhi.com/jobs/1219928.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-12-15 | — |
 | **中文在线** | **[商务助理实习生(J11157)](https://jinliqiuzhi.com/jobs/1207398.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-12-14 | — |
 | **商汤科技** | **[售前解决方案实习生](https://jinliqiuzhi.com/jobs/1206909.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 成都 | 2026-12-14 | — |
-| **华润新康医疗科技** | **[渠道商务实习生](https://jinliqiuzhi.com/jobs/1206318.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-12-14 | — |
 | **小米** | **[运营商销售管理-2027届](https://jinliqiuzhi.com/jobs/1204217.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 北京 | 2026-12-11 | — |
 | **Philips** | **[Sales Intern, JD](https://jinliqiuzhi.com/jobs/1207265.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 上海 | 2026-12-11 | — |
 | **湖北聚游科技** | **[市场拓展实习生](https://jinliqiuzhi.com/jobs/1205353.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE%E8%A1%8C%E6%94%BF%2F%E5%95%86%E5%8A%A1)** | 武汉 | 2026-12-11 | — |
@@ -97,6 +99,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **Roche** | **[实习医药信息顾问](https://jinliqiuzhi.com/jobs/1233800.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 九江 | 2026-12-31 | — |
+| **深圳华润三九医药贸易** | **[营销区域销售培训生/实习生-OTC浙江](https://jinliqiuzhi.com/jobs/1233127.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 杭州、金华 | 2026-12-31 | — |
 | **拜耳** | **[医药业务实习生-阜阳](https://jinliqiuzhi.com/jobs/1232412.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 阜阳 | 2026-12-30 | — |
 | **拜尔** | **[医药业务实习生-合肥](https://jinliqiuzhi.com/jobs/1232413.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 合肥 | 2026-12-30 | — |
 | **中国生物制药** | **[学术专员实习生（保定）(J17144)](https://jinliqiuzhi.com/jobs/1230278.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 保定 | 2026-12-29 | — |
@@ -113,7 +117,6 @@
 | ↳ | **[南阳-医疗器械销售实习生](https://jinliqiuzhi.com/jobs/1223334.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 南阳 | 2026-12-23 | — |
 | ↳ | **[平顶山-医疗器械销售实习生](https://jinliqiuzhi.com/jobs/1223333.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 平顶山 | 2026-12-23 | — |
 | **拜尔** | **[医药业务实习生-广州](https://jinliqiuzhi.com/jobs/1221177.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 广州 | 2026-12-22 | — |
-| **Roche** | **[实习医药信息顾问](https://jinliqiuzhi.com/jobs/1218201.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 杭州 | 2026-12-21 | — |
 | **北芯生命** | **[济南-医疗器械销售实习生](https://jinliqiuzhi.com/jobs/1214863.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 济南 | 2026-12-17 | — |
 | ↳ | **[合肥-医疗器械销售实习生](https://jinliqiuzhi.com/jobs/1214862.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 合肥 | 2026-12-17 | — |
 | **拜尔** | **[医药业务实习生-常州](https://jinliqiuzhi.com/jobs/1212767.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%8C%BB%E7%96%97%E9%94%80%E5%94%AE)** | 常州 | 2026-12-16 | — |
@@ -133,6 +136,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **深圳华润三九医药贸易** | **[营销区域销售培训生/实习生-专品陕西](https://jinliqiuzhi.com/jobs/1233129.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 西安 | 2026-12-31 | — |
+| ↳ | **[营销区域销售培训生/实习生-OTC贵州](https://jinliqiuzhi.com/jobs/1233128.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 贵阳 | 2026-12-31 | — |
 | **阿里巴巴** | **[飞猪-低星酒店实习生-武汉](https://jinliqiuzhi.com/jobs/1231899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 武汉 | 2026-12-30 | — |
 | **Tencent** | **[Tencent Cloud Business Development Intern (Thailand Market) 108561](https://jinliqiuzhi.com/jobs/1228946.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | — | 2026-12-27 | — |
 | **日立能源** | **[Business development intern](https://jinliqiuzhi.com/jobs/1225030.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 北京 | 2026-12-25 | — |
@@ -146,8 +151,8 @@
 | ↳ | **[业务员实习生](https://jinliqiuzhi.com/jobs/1206323.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 广州 | 2026-12-11 | — |
 | **华润三九** | **[营销区域销售培训生/实习生-专品山东](https://jinliqiuzhi.com/jobs/1198731.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 济南、青岛、济宁 | 2026-12-09 | — |
 | **中兴通讯** | **[310104-新业务拓展处-客户经理（实习生）-南京](https://jinliqiuzhi.com/jobs/1197735.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 南京 | 2026-12-07 | — |
+| **Tencent** | **[Tencent Cloud Sales Trainee 108474](https://jinliqiuzhi.com/jobs/1198542.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | — | 2026-12-07 | — |
 | **安徽均胜汽车** | **[【Intern】商务拓展实习生（海外市场方向）](https://jinliqiuzhi.com/jobs/1192809.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | — | 2026-12-04 | — |
-| **深圳市智显机器人科技** | **[AI销售工程师(J13862)](https://jinliqiuzhi.com/jobs/1191439.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E9%94%80%E5%94%AE)** | 北京 | 2026-12-02 | — |
 
 ## 金融销售
 
@@ -165,12 +170,12 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中国外运** | **[外运物流-华南区域-珠海公司业务实习生(J34716)](https://jinliqiuzhi.com/jobs/1234323.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%A4%96%E8%B4%B8%E9%94%80%E5%94%AE)** | 珠海 | 2026-12-31 | — |
 | **仁洁智能科技** | **[销售实习生（西语/葡语/阿拉伯语方向）](https://jinliqiuzhi.com/jobs/1228097.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%A4%96%E8%B4%B8%E9%94%80%E5%94%AE)** | 合肥 | 2026-12-28 | — |
 | **Tencent** | **[Tencent Cloud Business Development Intern (3-6 months, Thailand Market) 108562](https://jinliqiuzhi.com/jobs/1228945.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%A4%96%E8%B4%B8%E9%94%80%E5%94%AE)** | 深圳 | 2026-12-27 | — |
 | ↳ | **[Tencent Cloud Business Development Intern (Indonesia Market) 108564](https://jinliqiuzhi.com/jobs/1228942.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%A4%96%E8%B4%B8%E9%94%80%E5%94%AE)** | 深圳 | 2026-12-27 | — |
 | **云鲸智能** | **[渠道销售实习生（东南亚市场）(J14545)](https://jinliqiuzhi.com/jobs/1223641.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%A4%96%E8%B4%B8%E9%94%80%E5%94%AE)** | 深圳 | 2026-12-24 | — |
 | **影石Insta360** | **[海外销售实习生（无人机品线）](https://jinliqiuzhi.com/jobs/1191676.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%A4%96%E8%B4%B8%E9%94%80%E5%94%AE)** | 深圳 | 2026-12-04 | — |
-| **正浩创新** | **[【日常实习】销售实习生（德语流利）](https://jinliqiuzhi.com/jobs/1186246.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%A4%96%E8%B4%B8%E9%94%80%E5%94%AE)** | 深圳 | 2026-12-03 | — |
 
 ## 广告/会展销售
 
@@ -181,14 +186,6 @@
 | **百度** | **[日常实习（J108113）](https://jinliqiuzhi.com/jobs/1222209.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%B9%BF%E5%91%8A%2F%E4%BC%9A%E5%B1%95%E9%94%80%E5%94%AE)** | 香港 | 2026-12-23 | — |
 | **小红书** | **[商业化服饰行业cbd实习生](https://jinliqiuzhi.com/jobs/1201022.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E5%B9%BF%E5%91%8A%2F%E4%BC%9A%E5%B1%95%E9%94%80%E5%94%AE)** | 上海 | 2026-12-09 | — |
 
-## 服务业销售
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **中国旅游集团** | **[商品销售岗](https://jinliqiuzhi.com/jobs/1218984.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E6%9C%8D%E5%8A%A1%E4%B8%9A%E9%94%80%E5%94%AE)** | 深圳 | 2026-12-21 | — |
-| **华强方特旅游发展** | **[营业员实习生](https://jinliqiuzhi.com/jobs/1210337.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E6%9C%8D%E5%8A%A1%E4%B8%9A%E9%94%80%E5%94%AE)** | 邯郸 | 2026-12-15 | — |
-| **中国旅游集团** | **[奢侈品销售顾问（应届、实习）](https://jinliqiuzhi.com/jobs/1185704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E6%9C%8D%E5%8A%A1%E4%B8%9A%E9%94%80%E5%94%AE)** | 三亚 | 2026-12-02 | — |
-
 ## 汽车销售
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
@@ -196,6 +193,12 @@
 | **蔚来** | **[校招-乐道顾问-张家港](https://jinliqiuzhi.com/jobs/1217810.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E6%B1%BD%E8%BD%A6%E9%94%80%E5%94%AE)** | 苏州 | 2026-12-21 | — |
 | **永达汽车** | **[销售顾问实习生 别克 南汇](https://jinliqiuzhi.com/jobs/1203519.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E6%B1%BD%E8%BD%A6%E9%94%80%E5%94%AE)** | 上海 | 2026-12-10 | — |
 | **阿维塔** | **[销售实习生（重庆光环）](https://jinliqiuzhi.com/jobs/1199526.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E6%B1%BD%E8%BD%A6%E9%94%80%E5%94%AE)** | 重庆 | 2026-12-09 | — |
+
+## 服务业销售
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **华强方特旅游发展** | **[营业员实习生](https://jinliqiuzhi.com/jobs/1210337.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_sales_internship&utm_content=%E6%9C%8D%E5%8A%A1%E4%B8%9A%E9%94%80%E5%94%AE)** | 邯郸 | 2026-12-15 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
